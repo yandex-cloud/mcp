@@ -26,7 +26,8 @@ Prompts examples:
 
 ### Configuration
 
-To start working with Yandex Cloud Documentation MCP Server, you have to update your assistant's configuration (e.g. Cline, Roo Code or Claude Desktop) by adding `yandex-cloud-documentation` server.
+To start working with Yandex Cloud Documentation MCP Server, you have to update your assistant's configuration (e.g.
+Cline, Roo Code or Claude Desktop) by adding `yandex-cloud-documentation` server.
 
 There are two available ways:
 
@@ -81,7 +82,7 @@ Yandex Cloud Documentation MCP Server currently consists of one tool shown below
     <th> Description </th>
   </tr>
 
-  <tr>
+<tr>
     <td> documentation_generative_search </td>
     <td> Searches Yandex Cloud documentation with generative search </td>
   </tr>

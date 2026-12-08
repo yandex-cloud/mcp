@@ -1,6 +1,7 @@
 # Yandex Cloud Serverless Containers MCP Server
 
-MCP server for managing Yandex Cloud Serverless Containers - create, deploy, configure, and manage containerized applications with revisions, scaling policies, access control and container registry management.
+MCP server for managing Yandex Cloud Serverless Containers - create, deploy, configure, and manage containerized
+applications with revisions, scaling policies, access control and container registry management.
 
 ## Table of Contents
 
@@ -31,7 +32,8 @@ Prompts examples:
 
 ### Configuration
 
-To start working with Yandex Cloud Serverless Containers MCP Server, you have to update your assistant's configuration (e.g. Cline, Roo Code or Claude Desktop) by adding `yandex-cloud-containers` server.
+To start working with Yandex Cloud Serverless Containers MCP Server, you have to update your assistant's configuration
+(e.g. Cline, Roo Code or Claude Desktop) by adding `yandex-cloud-containers` server.
 
 There are two available ways:
 
@@ -43,13 +45,17 @@ Provides authentication via OAuth (browser-based, default) or Yandex Cloud CLI (
 
 **Prerequisites:**
 
-- Roles. Account to perform operations with this MCP Server must have the necessary [roles](https://yandex.cloud/en/docs/serverless-containers/security/#roles-list) (e.g., `editor` or `serverless-containers.admin`).
+- Roles. Account to perform operations with this MCP Server must have the necessary
+  [roles](https://yandex.cloud/en/docs/serverless-containers/security/#roles-list) (e.g., `editor` or
+  `serverless-containers.admin`).
 - Node.js 18.0.0 or higher
-- (Optional) [Yandex Cloud CLI](https://yandex.cloud/en/docs/cli/quickstart) (`yc`) - required only when using CLI authentication
+- (Optional) [Yandex Cloud CLI](https://yandex.cloud/en/docs/cli/quickstart) (`yc`) - required only when using CLI
+  authentication
 
 **Authentication Options:**
 
-- **OAuth (default, recommended)**: Run the package without authentication flags. Browser-based authentication is used automatically.
+- **OAuth (default, recommended)**: Run the package without authentication flags. Browser-based authentication is used
+  automatically.
 - **OAuth with explicit account selection**: Use `-S <user or service account ID>` or `-u <email>`
 - **CLI**: Use `-p <profile>` to authenticate via Yandex Cloud CLI (requires CLI installation)
 
@@ -75,11 +81,16 @@ Provides authentication via OAuth (browser-based, default) or Yandex Cloud CLI (
 
 **Prerequisites:**
 
-- Roles. Account to perform operations with this MCP Server must have the necessary [roles](https://yandex.cloud/en/docs/serverless-containers/security/#roles-list) (e.g., `editor` or `serverless-containers.admin`).
-- [IAM token](https://yandex.cloud/en/docs/iam/concepts/authorization/iam-token). You can get it using [Yandex Cloud CLI](https://yandex.cloud/en/docs/cli/quickstart):
+- Roles. Account to perform operations with this MCP Server must have the necessary
+  [roles](https://yandex.cloud/en/docs/serverless-containers/security/#roles-list) (e.g., `editor` or
+  `serverless-containers.admin`).
+
+- [IAM token](https://yandex.cloud/en/docs/iam/concepts/authorization/iam-token). You can get it using
+  [Yandex Cloud CLI](https://yandex.cloud/en/docs/cli/quickstart):
 
   - `yc iam create-token` for user account
-  - `yc iam create-token --impersonate-service-account-id <service-account-id>` for [service account](https://yandex.cloud/en/docs/iam/concepts/users/service-accounts)
+  - `yc iam create-token --impersonate-service-account-id <service-account-id>` for
+    [service account](https://yandex.cloud/en/docs/iam/concepts/users/service-accounts)
 
   > The IAM token has a maximum lifespan of **12 hours**. After expiration, it must be rotated.
 
@@ -102,10 +113,10 @@ Provides authentication via OAuth (browser-based, default) or Yandex Cloud CLI (
 
 ### Headers
 
-| Header | Description | Requireness |
-| ------------- | ------------- | --------- |
-| Folder-Id | Yandex Cloud folder as default value for MCP tool's input field `folder_id` | Optional |
-| Authorization | Yandex Cloud IAM Token for Streamable HTTP authorization | Required for Streamable HTTP |
+| Header        | Description                                                                 | Requireness                  |
+| ------------- | --------------------------------------------------------------------------- | ---------------------------- |
+| Folder-Id     | Yandex Cloud folder as default value for MCP tool's input field `folder_id` | Optional                     |
+| Authorization | Yandex Cloud IAM Token for Streamable HTTP authorization                    | Required for Streamable HTTP |
 
 ## Tools
 
@@ -117,9 +128,9 @@ Yandex Cloud Serverless Containers MCP Server currently consists of 24 tools lis
     <th> Description </th>
   </tr>
 
-  <tr>
+<tr>
     <td> docker_images_list </td>
-    <td> 
+    <td>
       List Yandex Cloud Docker images in the folder, container registry or repository.
       To upload a Docker image, use `docker push` in Command Line Interface (CLI).
     </td>

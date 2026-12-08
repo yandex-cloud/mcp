@@ -72,6 +72,7 @@ Provides authentication via OAuth (browser-based, default) or Yandex Cloud CLI (
 **Prerequisites:**
 
 - Roles. Account to perform operations with this MCP Server must have the `search-api.webSearch.user` [role](https://yandex.cloud/en/docs/search-api/security/) in the folder.
+
 - [IAM token](https://yandex.cloud/en/docs/iam/concepts/authorization/iam-token). You can get it using [Yandex Cloud CLI](https://yandex.cloud/en/docs/cli/quickstart):
 
   - `yc iam create-token` for user account
@@ -98,10 +99,10 @@ Provides authentication via OAuth (browser-based, default) or Yandex Cloud CLI (
 
 ### Headers
 
-| Header | Description | Requireness |
-| ------------- | ------------- | --------- |
-| Folder-Id | Yandex Cloud folder as default value for MCP tool's input field `folder_id` | Optional |
-| Authorization | Yandex Cloud IAM Token for Streamable HTTP authorization | Required for Streamable HTTP |
+| Header        | Description                                                                 | Requireness                  |
+| ------------- | --------------------------------------------------------------------------- | ---------------------------- |
+| Folder-Id     | Yandex Cloud folder as default value for MCP tool's input field `folder_id` | Optional                     |
+| Authorization | Yandex Cloud IAM Token for Streamable HTTP authorization                    | Required for Streamable HTTP |
 
 ## Tools
 
@@ -113,7 +114,7 @@ Yandex Search MCP Server currently consists of two tools listed below:
     <th> Description </th>
   </tr>
 
-  <tr>
+<tr>
     <td> search </td>
     <td> Searches via Yandex Search API by provided query </td>
   </tr>

@@ -2,7 +2,8 @@
 
 > The server is running in preview mode, some features may be unstable
 
-MCP server for managing Yandex Cloud MCP Gateway - create and configure MCP gateways with custom tools that can invoke functions, containers, HTTP endpoints, workflows, and other MCP servers.
+MCP server for managing Yandex Cloud MCP Gateway - create and configure MCP gateways with custom tools that can invoke
+functions, containers, HTTP endpoints, workflows, and other MCP servers.
 
 ## Table of Contents
 
@@ -33,7 +34,8 @@ Prompts examples:
 
 ### Configuration
 
-To start working with Yandex Cloud MCP Gateway MCP Server, you have to update your assistant's configuration (e.g. Cline, Roo Code or Claude Desktop) by adding `yandex-cloud-mcpgateway` server.
+To start working with Yandex Cloud MCP Gateway MCP Server, you have to update your assistant's configuration (e.g.
+Cline, Roo Code or Claude Desktop) by adding `yandex-cloud-mcpgateway` server.
 
 There are two available ways:
 
@@ -45,13 +47,16 @@ Provides authentication via OAuth (browser-based, default) or Yandex Cloud CLI (
 
 **Prerequisites:**
 
-- Roles. Account to perform operations with this MCP Server must have the necessary roles (e.g., `editor` or `serverless.mcpGateways.admin`).
+- Roles. Account to perform operations with this MCP Server must have the necessary roles (e.g., `editor` or
+  `serverless.mcpGateways.admin`).
 - Node.js 18.0.0 or higher
-- (Optional) [Yandex Cloud CLI](https://yandex.cloud/en/docs/cli/quickstart) (`yc`) - required only when using CLI authentication
+- (Optional) [Yandex Cloud CLI](https://yandex.cloud/en/docs/cli/quickstart) (`yc`) - required only when using CLI
+  authentication
 
 **Authentication Options:**
 
-- **OAuth (default, recommended)**: Run the package without authentication flags. Browser-based authentication is used automatically.
+- **OAuth (default, recommended)**: Run the package without authentication flags. Browser-based authentication is used
+  automatically.
 - **OAuth with explicit account selection**: Use `-S <user or service account ID>` or `-u <email>`
 - **CLI**: Use `-p <profile>` to authenticate via Yandex Cloud CLI (requires CLI installation)
 
@@ -77,11 +82,15 @@ Provides authentication via OAuth (browser-based, default) or Yandex Cloud CLI (
 
 **Prerequisites:**
 
-- Roles. Account to perform operations with this MCP Server must have the necessary roles (e.g., `editor` or `serverless.mcpGateways.admin`).
-- [IAM token](https://yandex.cloud/en/docs/iam/concepts/authorization/iam-token). You can get it using [Yandex Cloud CLI](https://yandex.cloud/en/docs/cli/quickstart):
+- Roles. Account to perform operations with this MCP Server must have the necessary roles (e.g., `editor` or
+  `serverless.mcpGateways.admin`).
+
+- [IAM token](https://yandex.cloud/en/docs/iam/concepts/authorization/iam-token). You can get it using
+  [Yandex Cloud CLI](https://yandex.cloud/en/docs/cli/quickstart):
 
   - `yc iam create-token` for user account
-  - `yc iam create-token --impersonate-service-account-id <service-account-id>` for [service account](https://yandex.cloud/en/docs/iam/concepts/users/service-accounts)
+  - `yc iam create-token --impersonate-service-account-id <service-account-id>` for
+    [service account](https://yandex.cloud/en/docs/iam/concepts/users/service-accounts)
 
   > The IAM token has a maximum lifespan of **12 hours**. After expiration, it must be rotated.
 
@@ -104,14 +113,14 @@ Provides authentication via OAuth (browser-based, default) or Yandex Cloud CLI (
 
 ### Headers
 
-| Header | Description | Requireness |
-| ------------- | ------------- | --------- |
-| Folder-Id | Yandex Cloud folder as default value for MCP tool's input field `folder_id` | Optional |
-| Authorization | Yandex Cloud IAM Token for Streamable HTTP authorization | Required for Streamable HTTP |
+| Header        | Description                                                                 | Requireness                  |
+| ------------- | --------------------------------------------------------------------------- | ---------------------------- |
+| Folder-Id     | Yandex Cloud folder as default value for MCP tool's input field `folder_id` | Optional                     |
+| Authorization | Yandex Cloud IAM Token for Streamable HTTP authorization                    | Required for Streamable HTTP |
 
 ## Tools
 
-Yandex Cloud MCP Gateway MCP Server currently consists of 7 tools listed below:
+Yandex Cloud MCP Gateway MCP Server provides the 8 tools listed below.
 
 <table>
   <tr>
@@ -119,7 +128,7 @@ Yandex Cloud MCP Gateway MCP Server currently consists of 7 tools listed below:
     <th> Description </th>
   </tr>
 
-  <tr>
+<tr>
     <td> mcp_gateway_get </td>
     <td> Get Yandex Cloud MCP Gateway </td>
   </tr>

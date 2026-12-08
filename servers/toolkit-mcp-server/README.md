@@ -76,6 +76,7 @@ Provides authentication via OAuth (browser-based, default) or Yandex Cloud CLI (
 **Prerequisites:**
 
 - Roles. Account to perform operations with this MCP Server must have the necessary roles (e.g., `editor` or `compute.admin`).
+
 - [IAM token](https://yandex.cloud/en/docs/iam/concepts/authorization/iam-token). You can get it using [Yandex Cloud CLI](https://yandex.cloud/en/docs/cli/quickstart):
 
   - `yc iam create-token` for user account
@@ -103,11 +104,11 @@ Provides authentication via OAuth (browser-based, default) or Yandex Cloud CLI (
 
 ### Headers
 
-| Header | Description | Requireness |
-| ------------- | ------------- | --------- |
-| Cloud-Id | Yandex Cloud cloud as default value for MCP tool's input field `cloud_id` | Optional |
-| Folder-Id | Yandex Cloud folder as default value for MCP tool's input field `folder_id` | Optional |
-| Authorization | Yandex Cloud IAM Token for Streamable HTTP authorization | Required for Streamable HTTP |
+| Header        | Description                                                                 | Requireness                  |
+| ------------- | --------------------------------------------------------------------------- | ---------------------------- |
+| Cloud-Id      | Yandex Cloud cloud as default value for MCP tool's input field `cloud_id`   | Optional                     |
+| Folder-Id     | Yandex Cloud folder as default value for MCP tool's input field `folder_id` | Optional                     |
+| Authorization | Yandex Cloud IAM Token for Streamable HTTP authorization                    | Required for Streamable HTTP |
 
 ## Tools
 
@@ -120,7 +121,7 @@ Yandex Cloud Toolkit MCP Server currently consists of 42 tools listed below:
     <th> Description </th>
   </tr>
 
-  <tr>
+<tr>
     <td rowspan="18"> Compute </td>
     <td> instance_get </td>
     <td> Get Yandex Cloud compute instance </td>
@@ -194,7 +195,7 @@ Yandex Cloud Toolkit MCP Server currently consists of 42 tools listed below:
     <td> List Yandex Cloud availability zones </td>
   </tr>
 
-  <tr>
+<tr>
     <td rowspan="4"> VPC </td>
     <td> network_get </td>
     <td> Get Yandex Cloud network </td>
@@ -212,7 +213,7 @@ Yandex Cloud Toolkit MCP Server currently consists of 42 tools listed below:
     <td> List Yandex Cloud security groups in network </td>
   </tr>
 
-  <tr>
+<tr>
     <td rowspan="5"> IAM </td>
     <td> roles_list </td>
     <td> List Yandex Cloud roles </td>
@@ -234,8 +235,8 @@ Yandex Cloud Toolkit MCP Server currently consists of 42 tools listed below:
     <td> Delete Yandex Cloud service account </td>
   </tr>
 
-  <tr>
-    <td rowspan="6"> Resource Manager </td>
+<tr>
+    <td rowspan="5"> Resource Manager </td>
     <td> clouds_list </td>
     <td> List Yandex Cloud clouds in organization </td>
   </tr>
@@ -256,7 +257,7 @@ Yandex Cloud Toolkit MCP Server currently consists of 42 tools listed below:
     <td> Update access bindings for Yandex Cloud folder </td>
   </tr>
 
-  <tr>
+<tr>
     <td rowspan="5"> Managed YDB </td>
     <td> ydb_database_get </td>
     <td> Get Yandex Cloud YDB database </td>
@@ -278,7 +279,7 @@ Yandex Cloud Toolkit MCP Server currently consists of 42 tools listed below:
     <td> Delete Yandex Cloud YDB database </td>
   </tr>
 
-  <tr>
+<tr>
     <td rowspan="5"> Object Storage (S3) </td>
     <td> bucket_get </td>
     <td> Get Yandex Cloud Object Storage bucket </td>
@@ -304,4 +305,4 @@ Yandex Cloud Toolkit MCP Server currently consists of 42 tools listed below:
 ### Current Restrictions
 
 1. Only serverless YDB databases creation and update supported;
-2. Access managing is available only for folders;
+1. Access managing is available only for folders;
